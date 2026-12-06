@@ -1,36 +1,38 @@
 # Hi, I'm Shifa 👋
 
-I'm interested in **data analytics** and **web development**. I enjoy building practical projects, exploring data, and creating digital tools that solve real problems.
+I'm interested in **data analytics and web development**, with a focus on exploring data and building practical digital solutions.
 
 ## Featured projects
 
-### 🌍 [CertFund Africa](https://github.com/shifaalnakhlani-eng/Certfund-Africa)
-A collaborative platform concept connecting students who need support with professional certification costs to potential sponsors. Built with React, TypeScript, Tailwind CSS, and Supabase.
+### Data analytics
 
-### 📊 [Customer Trends Data Analysis](https://github.com/shifaalnakhlani-eng/customer-trends-data-analysis-SQL-Python-PowerBI)
-An end-to-end data analytics project exploring customer shopping behaviour with SQL, Python, and Power BI.
+| Project | Description | Tools |
+| --- | --- | --- |
+| [Customer Trends Analysis](https://github.com/shifaalnakhlani-eng/customer-trends-data-analysis-SQL-Python-PowerBI) | End-to-end analysis of customer shopping behaviour | SQL, Python, Power BI |
+| [Bank Loan Analysis](https://github.com/shifaalnakhlani-eng/bank-loan-analysis) | Financial data analysis project | — |
+| [SQL Data Analysis Projects](https://github.com/shifaalnakhlani-eng/SQL-data-analysis-projects-) | SQL portfolio, including e-commerce inventory analysis | SQL |
 
-### 🛒 [SQL Data Analysis Projects](https://github.com/shifaalnakhlani-eng/SQL-data-analysis-projects-)
-SQL-focused analysis and portfolio work, including an e-commerce inventory analysis.
+### Web and software development
 
-### 🎓 [Scholarship Platform](https://github.com/shifaalnakhlani-eng/scholarship-platform)
-A front-end scholarship management prototype built with HTML.
+| Project | Description | Tools |
+| --- | --- | --- |
+| [CertFund Africa](https://github.com/shifaalnakhlani-eng/Certfund-Africa) | Collaborative platform concept connecting certification applicants with potential sponsors | React, TypeScript, Tailwind CSS, Supabase |
+| [Scholarship Platform](https://github.com/shifaalnakhlani-eng/scholarship-platform) | Front-end scholarship management prototype | HTML |
+| [Healthcare Appointment System](https://github.com/shifaalnakhlani-eng/AS-System-) | Healthcare booking and clinic management system; original author credited in repository. Source upload pending verification. | PHP, MySQL, XAMPP |
 
 ## Skills & tools
 
 - **Data analytics:** SQL, Python, Power BI
 - **Web development:** React, TypeScript, HTML, CSS, Tailwind CSS
 - **Backend services:** Supabase
-- **Tools:** Git, GitHub, Jupyter Notebook, Vite
+- **Development tools:** Git, GitHub, Jupyter Notebook, Vite
 
-## Currently focused on
+## Currently learning
 
-- Building stronger data cleaning, analysis, and visualization skills.
-- Developing useful web applications and improving frontend skills.
-- Writing clearer documentation and presenting projects professionally.
+- Data cleaning, analysis and visualization
+- Frontend development and practical web applications
+- Technical documentation and project presentation
 
-## Let's connect
+## Connect
 
-I'm always learning and adding to my portfolio. Feel free to explore my repositories and follow my progress.
-
-- GitHub: [@shifaalnakhlani-eng](https://github.com/shifaalnakhlani-eng)
+[GitHub — @shifaalnakhlani-eng](https://github.com/shifaalnakhlani-eng) · [Portfolio website](https://shifaalnakhlani.github.io/)
