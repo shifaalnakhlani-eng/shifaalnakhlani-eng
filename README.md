@@ -1,20 +1,8 @@
-<p align="center">
-  <a href="https://github.com/shifaalnakhlani-eng"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:51243D,100:D94D8C&height=220&section=header&text=Shifa&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Aspiring%20Data%20Analyst%20%C2%B7%20Business%20Intelligence&descSize=22&descAlignY=64" width="100%" alt="Shifa — Aspiring Data Analyst" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=2500&pause=1200&color=FFE4F0&background=51243D&center=true&vCenter=true&width=854&height=64&lines=%3E+Turning+data+into+insights.;%3E+SQL+%7C+Python+%7C+Power+BI+%7C+Excel;%3E+Learning.+Analyzing.+Building." width="100%" alt="Turning data into insights" />
-</p>
+<p align="center"><img src="assets/shifa-hero.svg" width="100%" alt="Shifa — Aspiring Data Analyst and Business Intelligence" /></p>
 
-<p align="center">
-  <a href="https://github.com/shifaalnakhlani-eng"><img src="https://img.shields.io/badge/GitHub-D94D8C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/shifaalnakhlani-eng/SQL-data-analysis-projects-"><img src="https://img.shields.io/badge/Analytics_Portfolio-D94D8C?style=for-the-badge" alt="Analytics portfolio" /></a>
-</p>
+<p align="center"><a href="https://github.com/shifaalnakhlani-eng/SQL-data-analysis-projects-">Analytics portfolio</a> · <a href="https://github.com/shifaalnakhlani-eng?tab=repositories">Repositories</a></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/4-Core_Analytics_Tools-F8C8DC?style=for-the-badge&labelColor=51243D" alt="Four core analytics tools" />
-  <img src="https://img.shields.io/badge/Focus-Business_Intelligence-F8C8DC?style=for-the-badge&labelColor=51243D" alt="Business intelligence focus" />
-  <img src="https://img.shields.io/badge/Open_to-Entry_Level_Roles-F8C8DC?style=for-the-badge&labelColor=51243D" alt="Open to entry-level roles" />
-</p>
-
-## 🧬 About me
+## About me
 
 ```python
 me = {
@@ -46,14 +34,14 @@ I enjoy exploring data, identifying patterns and communicating findings through 
       <sub><b>End-to-end analytics case study</b></sub>
       <p>Explores purchasing patterns, customer segments, discounts and subscription behavior through data preparation, SQL analysis and dashboard reporting.</p>
       <p><code>SQL</code> <code>Python</code> <code>Power BI</code></p>
-      <a href="https://github.com/shifaalnakhlani-eng/customer-trends-data-analysis-SQL-Python-PowerBI"><img src="https://img.shields.io/badge/View_Project-D94D8C?style=for-the-badge" alt="View project" /></a>
+      <a href="https://github.com/shifaalnakhlani-eng/customer-trends-data-analysis-SQL-Python-PowerBI"><img src="https://img.shields.io/badge/View_Project-701A3D?style=for-the-badge" alt="View project" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏦 <a href="https://github.com/shifaalnakhlani-eng/bank-loan-analysis">Bank Loan Analysis</a></h3>
       <sub><b>Financial reporting</b></sub>
       <p>Examines a dataset of 38,576 loan records from 2021 through SQL analysis and dashboard-oriented reporting.</p>
       <p><code>SQL</code> <code>Python</code></p>
-      <a href="https://github.com/shifaalnakhlani-eng/bank-loan-analysis"><img src="https://img.shields.io/badge/View_Project-D94D8C?style=for-the-badge" alt="View project" /></a>
+      <a href="https://github.com/shifaalnakhlani-eng/bank-loan-analysis"><img src="https://img.shields.io/badge/View_Project-701A3D?style=for-the-badge" alt="View project" /></a>
     </td>
   </tr>
   <tr>
@@ -95,7 +83,13 @@ I enjoy exploring data, identifying patterns and communicating findings through 
 <p align="center"><b>Interested in data analytics, BI and meaningful business problems? Let's connect.</b></p>
 
 <p align="center">
-  <a href="https://github.com/shifaalnakhlani-eng"><img src="https://img.shields.io/badge/Explore_My_Work-D94D8C?style=for-the-badge&logo=github" alt="Explore my work" /></a>
+  <a href="https://github.com/shifaalnakhlani-eng"><img src="https://img.shields.io/badge/Explore_My_Work-701A3D?style=for-the-badge&logo=github" alt="Explore my work" /></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:D94D8C,100:51243D&height=90&section=footer&text=Stay%20curious.%20Keep%20learning.&fontSize=27&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Stay curious. Keep learning." /></p>
+## GitHub activity
+
+[View my live GitHub contribution calendar](https://github.com/shifaalnakhlani-eng#year-list)
+
+<p align="center"><a href="https://github.com/shifaalnakhlani-eng"><img src="https://ghchart.rshah.org/701A3D/shifaalnakhlani-eng" alt="GitHub contribution calendar — live third-party chart" width="100%" /></a></p>
+
+<p align="center"><img src="assets/shifa-footer.svg" width="100%" alt="Stay curious. Keep building." /></p>
