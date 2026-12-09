@@ -1,4 +1,13 @@
 <p align="center"><img src="assets/editorial-hero.svg" width="100%" alt="Shifa Adel Alnakhlani — aspiring data analyst" /></p>
+
+
+I’m Shifa Al Nakhli. My work brings together **data analytics**, **front-end development**, and **customer service**.
+
+- **Data analytics** · SQL, Python, Power BI, and Excel for cleaning data, verifying results, and explaining what they mean.
+- **Front-end development** · Responsive interfaces and working workflows built with HTML, CSS, JavaScript, and React.
+- **Customer service** · Clear communication, careful listening, and consistent follow-up when helping people resolve issues.
+
+[View my ECHO portfolio](https://shifa-echo-portfolio-achievements.vercel.app/)
 <p align="center"><a href="https://github.com/shifaalnakhlani-eng/SQL-data-analysis-projects-"><img src="https://img.shields.io/badge/PORTFOLIO-Analytics%20projects-701A3D?style=for-the-badge&amp;labelColor=190B12&amp;logo=github&amp;logoColor=white" alt="PORTFOLIO: Analytics projects" /></a></p>
 <p align="center"><a href="https://github.com/shifaalnakhlani-eng"><img src="https://img.shields.io/badge/GITHUB-shifaalnakhlani--eng-701A3D?style=for-the-badge&amp;labelColor=190B12&amp;logo=github&amp;logoColor=white" alt="GITHUB: shifaalnakhlani-eng" /></a></p>
 <p align="center"><img src="assets/about-title.svg" width="100%" alt="About me" /></p>
